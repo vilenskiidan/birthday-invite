@@ -8,7 +8,7 @@ h1{font-size:20px;margin:0 0 16px;color:#3b2e6f}
 .btn:active{transform:translateY(2px)}
 .btn.primary{background:linear-gradient(90deg,#ff6b6b,#ff8e53);color:white;box-shadow:0 8px 18px rgba(255,123,123,0.24)}
 .btn.secondary{background:transparent;border:2px solid rgba(59,46,111,0.12);color:#3b2e6f;margin-top:14px}
-.hidden{display:none}
+.hidden{display:none !important}
 .celebrate{margin-top:18px;display:flex;flex-direction:column;align-items:center;gap:12px}
 .yay{font-size:18px;color:#ef476f;font-weight:800}
 .heart{font-size:48px;filter:drop-shadow(0 8px 18px rgba(239,71,111,0.18));}
