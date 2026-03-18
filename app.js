@@ -5,12 +5,20 @@ document.addEventListener('DOMContentLoaded',()=>{
   const heart = document.getElementById('heart')
   const greeting = document.getElementById('greeting')
   const calendarBtn = document.getElementById('calendarBtn')
+  const addCalendarWrapper = document.getElementById('addCalendarWrapper')
+  const dateText = document.getElementById('dateText')
+  const locationText = document.getElementById('locationText')
 
   confirmBtn.addEventListener('click',()=>{
     // change visible text
     celebrate.classList.remove('hidden')
     greeting.classList.add('hidden')
     confirmBtn.classList.add('hidden')
+
+    // reveal calendar controls and small info
+    addCalendarWrapper.classList.remove('hidden')
+    dateText.classList.remove('hidden')
+    locationText.classList.remove('hidden')
 
     // animate heart
     heart.classList.remove('animate')
@@ -31,7 +39,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const end = '20260325T211500'
   const params = new URLSearchParams({
     action: 'TEMPLATE',
-    text: '', // empty title as requested
+    text: 'יום הולדת ליהלי - אווירה מובטחת',
     dates: `${start}/${end}`,
     location: 'גורדון 17, תל אביב יפו',
     ctz: 'Asia/Jerusalem'
